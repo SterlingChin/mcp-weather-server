@@ -17,13 +17,12 @@
   "license": "ISC",
   "description": "A ready-to-use implementation of the Model Context Protocol (MCP) that extends Claude with real-time weather data capabilities.",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.21.0",
-    "zod": "^3.24.2"
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "undici": "^7.16.0",
+    "zod": "^4.2.1"
   },
   "devDependencies": {
-    "@types/node": "^24.10.0"
-  },
-  "dependencies": {
-    "zod": "^4.1.12"
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
   }
 }

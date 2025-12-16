@@ -3,17 +3,16 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 // Base config
-const NUTRITION_API_BASE = "https://api.api-ninjas.com/v1/nutrition";
+const NUTRITION_API_BASE = "http://localhost:3000/api/nutrition";
 const API_KEY = "VFyI2ioAU/JGxhcU2qDh6A==kpQMaygy5VXvu92u"; // safer to store key in env var
+
 
 // Create MCP server instance
 const server = new McpServer({
   name: "nutrition",
   version: "1.0.0",
-  capabilities: {
-    resources: {},
-    tools: {},
-  },
+  // Note: 'capabilities' is not part of the McpServer constructor config type;
+  // register tools separately using server.tool(...)
 });
 
 //npm install @modelcontextprotocol/sdk
