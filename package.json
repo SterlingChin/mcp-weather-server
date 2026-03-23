@@ -18,6 +18,8 @@
   "description": "A ready-to-use implementation of the Model Context Protocol (MCP) that extends Claude with real-time weather data capabilities.",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.25.1",
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
     "undici": "^7.16.0",
     "zod": "^4.2.1"
   },
